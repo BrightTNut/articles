@@ -1,0 +1,11 @@
+[package]
+name = "articles"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix = "0.13.5"
+actix-web = "4.12.1"
+dotenv = "0.15.0"
+serde = { version = "1.0.228", features = ["derive"] }
+sqlx = { version = "0.8.6", features = ["runtime-tokio-native-tls","postgres"] }
